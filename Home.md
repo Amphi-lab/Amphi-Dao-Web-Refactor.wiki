@@ -9,6 +9,14 @@ pnpm install
 npm run dev
 ```
 
+# Test [Cypress](https://www.cypress.io)
+```shell
+npm install cypress --save-dev
+```
+
+```shell
+npx cypress open
+```
 
 # [Storybook](https://juejin.cn/post/7044428114264326175)
 ## 安装storybook/cli脚手架并安装依赖
